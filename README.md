@@ -1,18 +1,19 @@
 # Flood-Affected Household Survey Questionnaire
 
-I developed a structured household survey questionnaire using KoboToolbox for a research project examining flood-induced health challenges.
+Developed a structured household survey instrument for research on flood-related health challenges, with a focus on systematic data collection and questionnaire design.
 
-The questionnaire was designed to collect household-level information through a structured set of questions.
+**Key Contributions**
+- Designed and structured household-level survey questions.
+- Developed a bilingual questionnaire in English and Bangla.
+- Converted the questionnaire into a digital XLSForm using KoboToolbox.
 
-**Tools:** KoboToolbox, XLSForm
+**Tools:** KoboToolbox | XLSForm | Microsoft Excel
 
-**My Contribution:** Questionnaire design, question structuring, and digital form development.
+## Sample Questionnaire
 
-## Shared Materials
+Selected sections of the questionnaire are shared below in two formats:
 
-A sample section of the questionnaire is provided in two formats:
+- **XLSForm:** Editable digital survey structure.
+- **PDF:** Formatted questionnaire preview with English and Bangla questions.
 
-- XLSForm (Excel)
-- PDF (Questionnaire Preview)
-
-The shared files represent a sample of my questionnaire design work. The complete questionnaire contains additional questions and is not publicly shared for privacy reasons.
+*Only selected sample sections are publicly available. The complete questionnaire is withheld to protect research materials and privacy.*
