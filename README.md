@@ -13,7 +13,7 @@ Developed a structured household survey instrument for research on flood-related
 
 Selected sections of the questionnaire are shared below in two formats:
 
-- **XLSForm:** Editable digital survey structure.
-- **PDF:** Formatted questionnaire preview with English and Bangla questions.
+- **[View Sample Questionnaire (PDF)](Sample%20Questionnaire%20for%20Flood-Induced%20Health%20Challenges.pdf)**
+- **[Download XLSForm (Excel)](flood_affected_household_survey_sample.xlsx)**
 
 *Only selected sample sections are publicly available. The complete questionnaire is withheld to protect research materials and privacy.*
